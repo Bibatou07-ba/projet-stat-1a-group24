@@ -25,3 +25,16 @@ Semaine n° 1
 - [ ] Mettre en place renv
 - [ ] Script d'import des données
 - [ ] Premières analyses
+
+
+
+
+
+
+
+
+
+
+
+
+
